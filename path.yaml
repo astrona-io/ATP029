@@ -1,0 +1,142 @@
+apiVersion: content.astrona.io/v1alpha1
+kind: TrainingPath
+metadata:
+  id: ATP029
+  slug: networking-fundamentals
+  title: "Networking Fundamentals"
+  description: >-
+    The Networking Fundamentals track: one course per domain — how networks
+    work, IP addressing and subnets, ports and transport protocols, name
+    resolution with DNS, routing, NAT and firewalls, and HTTP with layer by
+    layer troubleshooting — with readings, ungraded playgrounds and graded
+    hands-on labs that run in Ubuntu virtual machines on your own computer
+    with the Astrona CLI.
+  version: "0.1.0"
+  language: "en"
+  maturity: draft
+  authors:
+    - name: "Paris Nakita Kejser"
+      email: "paris@astrona.io"
+      company: "Astrona.io"
+  tags:
+    - "Networking"
+    - "TCP/IP"
+    - "DNS"
+    - "Linux"
+    - "Foundation"
+  license: "Apache-2.0"
+
+spec:
+  audience: "New starters who know a little Linux and want to understand how traffic gets from one host to another before they learn containers and Kubernetes."
+  difficulty: "Beginner"
+
+  # There is no certification exam for this track. The domains and their
+  # weights below are Astrona's own.
+  examPreparation:
+    enabled: false
+
+  prerequisites:
+    - "Linux Fundamentals: the shell, files, users, sudo and packages on Ubuntu."
+    - "A computer that can run the Astrona CLI with QEMU virtual machines, for the labs."
+
+  learningOutcomes:
+    - "Explain how a packet travels from one host to another through the layers of the TCP/IP model, and read the interfaces and addresses of a Linux host."
+    - "Read and classify IPv4 and IPv6 addresses, work out subnets with CIDR prefixes, and find the default gateway."
+    - "Tell TCP from UDP, list listening sockets with ss and make a service reachable from another host."
+    - "Explain how DNS turns names into addresses, query record types with dig and fix a broken resolver."
+    - "Add a static route, forward a port with NAT and allow only the services a host needs through its firewall."
+    - "Read an HTTP exchange with curl, put a reverse proxy in front of web servers and troubleshoot a broken connection layer by layer."
+
+  # One stage per domain. Each stage's learningOutcomes are the module
+  # titles of its repository's astrona.yaml.
+  stages:
+    - id: "ATP029-STG001"
+      title: "How Networks Work"
+      description: "What a network is, the four layers of the TCP/IP model, and the interfaces, MAC addresses and IP addresses of a Linux host."
+      weight: 10
+      learningOutcomes:
+        - "What A Network Is"
+        - "Layers, Simplified"
+        - "Your Machine On The Network"
+      maturity: draft
+      content:
+        - ref: ATS154
+          repository: "https://github.com/astrona-io/ATS154"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP029-STG002"
+      title: "IP Addressing"
+      description: "IPv4 addresses and their ranges, subnets and CIDR prefixes worked out with ipcalc, the default gateway, and IPv6 addresses including loopback and link-local."
+      weight: 20
+      learningOutcomes:
+        - "IPv4 Addresses"
+        - "Subnets And CIDR"
+        - "Gateways And IPv6"
+      maturity: draft
+      content:
+        - ref: ATS155
+          repository: "https://github.com/astrona-io/ATS155"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP029-STG003"
+      title: "Ports, TCP And UDP"
+      description: "Ports and sockets, TCP and UDP on the wire with ss and nc, and the address a listening service is bound to, so another host can reach it."
+      weight: 15
+      learningOutcomes:
+        - "Ports And Sockets"
+        - "TCP And UDP"
+        - "Listening Services"
+      maturity: draft
+      content:
+        - ref: ATS156
+          repository: "https://github.com/astrona-io/ATS156"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP029-STG004"
+      title: "Name Resolution And DNS"
+      description: "How DNS turns names into addresses, the common record types read with dig, /etc/hosts and the system resolver, and following a lookup through the DNS hierarchy with dig +trace."
+      weight: 20
+      learningOutcomes:
+        - "How DNS Works"
+        - "DNS Record Types"
+        - "Local Names And The Resolver"
+        - "Follow A Lookup Through The Hierarchy"
+      maturity: draft
+      content:
+        - ref: ATS157
+          repository: "https://github.com/astrona-io/ATS157"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP029-STG005"
+      title: "Routing, NAT And Firewalls"
+      description: "Static routes and IP forwarding on a Linux router, NAT and port forwarding with nftables, and a host firewall that allows only SSH and HTTP."
+      weight: 15
+      learningOutcomes:
+        - "Routing"
+        - "NAT And Port Forwarding"
+        - "Firewalls"
+      maturity: draft
+      content:
+        - ref: ATS158
+          repository: "https://github.com/astrona-io/ATS158"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP029-STG006"
+      title: "HTTP, Load Balancing And Troubleshooting"
+      description: "HTTP exchanges read with curl -v, nginx as a reverse proxy and load balancer in front of two web servers, and troubleshooting a broken connection layer by layer with ping, traceroute, tcpdump and getent."
+      weight: 20
+      learningOutcomes:
+        - "HTTP Basics"
+        - "Proxies And Load Balancers"
+        - "Troubleshooting Toolkit"
+      maturity: draft
+      content:
+        - ref: ATS159
+          repository: "https://github.com/astrona-io/ATS159"
+          path: "."
+          version: "0.1.0"

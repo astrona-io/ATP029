@@ -11,12 +11,12 @@ troubleshoot a broken connection layer by layer.
 
 | Stage | Domain | Weight | Content | Status |
 | --- | --- | --- | --- | --- |
-| STG001 | How Networks Work | 10 % | [ATS154](https://github.com/astrona-io/ATS154) | Draft, labs not yet tested |
-| STG002 | IP Addressing | 20 % | [ATS155](https://github.com/astrona-io/ATS155) | Draft, labs not yet tested |
-| STG003 | Ports, TCP And UDP | 15 % | [ATS156](https://github.com/astrona-io/ATS156) | Draft, labs not yet tested |
-| STG004 | Name Resolution And DNS | 20 % | [ATS157](https://github.com/astrona-io/ATS157) | Draft, labs not yet tested |
-| STG005 | Routing, NAT And Firewalls | 15 % | [ATS158](https://github.com/astrona-io/ATS158) | Draft, labs not yet tested |
-| STG006 | HTTP, Load Balancing And Troubleshooting | 20 % | [ATS159](https://github.com/astrona-io/ATS159) | Draft, labs not yet tested |
+| STG001 | How Networks Work | 10 % | [ATS154](https://github.com/astrona-io/ATS154) | Alpha, labs not yet tested |
+| STG002 | IP Addressing | 20 % | [ATS155](https://github.com/astrona-io/ATS155) | Alpha, labs not yet tested |
+| STG003 | Ports, TCP And UDP | 15 % | [ATS156](https://github.com/astrona-io/ATS156) | Alpha, labs not yet tested |
+| STG004 | Name Resolution And DNS | 20 % | [ATS157](https://github.com/astrona-io/ATS157) | Alpha, labs not yet tested |
+| STG005 | Routing, NAT And Firewalls | 15 % | [ATS158](https://github.com/astrona-io/ATS158) | Alpha, labs not yet tested |
+| STG006 | HTTP, Load Balancing And Troubleshooting | 20 % | [ATS159](https://github.com/astrona-io/ATS159) | Alpha, labs not yet tested |
 
 Labs run in Ubuntu 24.04 QEMU virtual machines; several labs join two or
 three VMs on lab network segments. Tool versions are the Ubuntu 24.04

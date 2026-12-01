@@ -13,7 +13,7 @@ metadata:
     with the Astrona CLI.
   version: "0.1.0"
   language: "en"
-  maturity: draft
+  maturity: alpha
   authors:
     - name: "Paris Nakita Kejser"
       email: "paris@astrona.io"
@@ -58,7 +58,7 @@ spec:
         - "What A Network Is"
         - "Layers, Simplified"
         - "Your Machine On The Network"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS154
           repository: "https://github.com/astrona-io/ATS154"
@@ -73,7 +73,7 @@ spec:
         - "IPv4 Addresses"
         - "Subnets And CIDR"
         - "Gateways And IPv6"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS155
           repository: "https://github.com/astrona-io/ATS155"
@@ -88,7 +88,7 @@ spec:
         - "Ports And Sockets"
         - "TCP And UDP"
         - "Listening Services"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS156
           repository: "https://github.com/astrona-io/ATS156"
@@ -104,7 +104,7 @@ spec:
         - "DNS Record Types"
         - "Local Names And The Resolver"
         - "Follow A Lookup Through The Hierarchy"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS157
           repository: "https://github.com/astrona-io/ATS157"
@@ -119,7 +119,7 @@ spec:
         - "Routing"
         - "NAT And Port Forwarding"
         - "Firewalls"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS158
           repository: "https://github.com/astrona-io/ATS158"
@@ -134,7 +134,7 @@ spec:
         - "HTTP Basics"
         - "Proxies And Load Balancers"
         - "Troubleshooting Toolkit"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS159
           repository: "https://github.com/astrona-io/ATS159"
